@@ -47,17 +47,12 @@ I enjoy transforming raw data into meaningful insights and building practical, d
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Statistics & Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=salich-123&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=salich-123&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-</p>
-
-## 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=salich-123&theme=tokyonight&hide_border=true" />
+  <a href="https://gitshine.com/stats/salich-123">
+    <img src="https://gitshine.com/card/salich-123?theme=tokyonight" width="100%" alt="GitHub Statistics and Contribution Graph"/>
+  </a>
 </p>
 
 ---
