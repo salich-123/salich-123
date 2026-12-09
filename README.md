@@ -120,8 +120,6 @@ Power BI | Python | Pandas | NumPy
 - Data cleaning and exploratory analysis.
 - Power BI dashboard and visual reporting.
 
-[💻 GitHub](https://github.com/salich-123)
-
 </td>
 </tr>
 </table>
