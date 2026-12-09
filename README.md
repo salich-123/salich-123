@@ -69,99 +69,14 @@ Passionate about Data Science, Data Analytics, Artificial Intelligence, and buil
 </p>
 
 ---
-
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 📊 AI Data Analysis Assistant
-Python | Streamlit | Pandas | NumPy
-
-- Upload and analyze CSV/Excel files.
-- Data cleaning and EDA.
-- Interactive charts and AI-powered insights.
-
-[🔗 Live Demo](https://ai-data-analysis-assistants.streamlit.app/)  
-
-</td>
-<td width="50%" valign="top">
-
-### 🚌 SmartStop AI
-HTML | CSS | JavaScript
-
-- Smart commute assistance application.
-- Starting point and destination selection.
-- Distance calculation and destination alerts.
-
-[🌐 Live Website](https://smartstop-ai.vercel.app/)  
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ❤️ RAXT-Net
-Python | XGBoost | TabNet | TensorFlow
-
-- Hybrid cardiovascular disease prediction.
-- Data preprocessing and feature extraction.
-- Model evaluation using ML metrics.
-
-[🌐 Live Demo](https://raxt-net-heart-disease-prediction-s.streamlit.app/)  
-</td>
-<td width="50%" valign="top">
-
-### 📈 TransitPulse
-Power BI | Python | Pandas | NumPy
-
-- Public transport reliability analysis.
-- Data cleaning and exploratory analysis.
-- Power BI dashboard and visual reporting.
-
-</td>
-</tr>
-</table>
-## 💼 Internship Experience
-
-### Data Science & Analyst Intern
-**Zidio Development** | Bengaluru | Aug 2025 – Sep 2025
-
-- Cleaned and analyzed datasets using Python and SQL.
-- Created visual reports using Power BI.
-- Applied data preprocessing and introductory machine learning techniques.
-
-### Business Development Associate Intern
-**Anapty CodeEmy Technologies Pvt. Ltd.** | Coimbatore | Feb 2026 – Mar 2026
-
-- Supported lead generation and customer outreach.
-- Communicated with prospective clients.
-- Assisted customer engagement and training-program information activities.
-
----
-
-## 🎓 Education
-
-**B.E. Computer Science and Design**
-
-Erode Sengunthar Engineering College, Perundurai
-
-2022 – 2026 | CGPA: 8.32 / 10
-
----
-
-## 📚 Courses & Certifications
-
-- Data Science – Login360, Chennai (2026)
-- Cloud Computing – NPTEL (2023)
-- Basics of Python – Infosys
-- Learning Pandas – Infosys
-- Data Visualization with Python – Cognitive Class
-- Power BI Workshop – Office Master
-- Generative AI in Data Analytics Workshop – Office Master
-
----
+| Project | Description |
+|---|---|
+| 📊 AI Data Analysis Assistant | Interactive data analysis, visualization and AI-powered insights |[🔗 Live Demo](https://ai-data-analysis-assistants.streamlit.app/)  |
+| 🚌 SmartStop AI | Smart transportation and commute intelligence |[🌐 Live Website](https://smartstop-ai.vercel.app/)  |
+| 🚦 TransitPulse | Transit dashboard and commute data analysis |
+| ❤️ RAXT-Net | Machine learning-based heart disease prediction |[🌐 Live Demo](https://raxt-net-heart-disease-prediction-s.streamlit.app/)  |
 
 ## 📊 GitHub Statistics
 
