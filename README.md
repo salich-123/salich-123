@@ -72,72 +72,63 @@ Passionate about Data Science, Data Analytics, Artificial Intelligence, and buil
 
 ## 🚀 Featured Projects
 
-### 1. 📊 AI Data Analysis Assistant
+<table>
+<tr>
+<td width="50%" valign="top">
 
-An interactive data analysis application that simplifies dataset exploration and generates meaningful insights.
+### 📊 AI Data Analysis Assistant
+Python | Streamlit | Pandas | NumPy
 
-- Upload and analyze CSV and Excel datasets.
-- Perform data cleaning and exploratory data analysis.
-- Generate statistical summaries and dynamic visualizations.
-- AI-powered dataset question answering.
-- Generate downloadable analysis reports.
+- Upload and analyze CSV/Excel files.
+- Data cleaning and EDA.
+- Interactive charts and AI-powered insights.
 
-**Tech Stack:** Python, Pandas, NumPy, Streamlit, Matplotlib, Seaborn
+[🔗 Live Demo](https://ai-data-analysis-assistants.streamlit.app/)  
+[💻 GitHub](https://github.com/salich-123/AI-Data-Analysis-Assistant)
 
-🔗 [Live Demo](https://ai-data-analysis-assistants.streamlit.app/)
- 
-🔗 [GitHub Repository](https://github.com/salich-123/AI-Data-Analysis-Assistant)
+</td>
+<td width="50%" valign="top">
 
----
+### 🚌 SmartStop AI
+HTML | CSS | JavaScript
 
-### 2. 🚌 SmartStop AI – Smart Commute Assistance
-
-A smart transportation web application designed to help passengers monitor their journey and reach their destinations efficiently.
-
+- Smart commute assistance application.
 - Starting point and destination selection.
-- Route distance estimation.
-- Interactive map-based interface.
-- Location-based commute assistance.
+- Distance calculation and destination alerts.
 
-**Tech Stack:** HTML, CSS, JavaScript, Geolocation, Leaflet
+[🌐 Live Website](https://smartstop-ai.vercel.app/)  
+[💻 GitHub](https://github.com/salich-123/SmartStop-AI)
 
-🔗 [Live Website](https://smartstop-ai.vercel.app/)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-🔗 [GitHub Repository](https://github.com/salich-123/SmartStop-AI)
+### ❤️ RAXT-Net
+Python | XGBoost | TabNet | TensorFlow
 
----
+- Hybrid cardiovascular disease prediction.
+- Data preprocessing and feature extraction.
+- Model evaluation using ML metrics.
 
-### 3. 🚦 TransitPulse – Chennai Public Transport Analytics
+[🌐 Live Demo](https://raxt-net-heart-disease-prediction-s.streamlit.app/)  
+[💻 GitHub](https://github.com/salich-123/raxt-net-heart-disease-prediction)
 
-A public transportation analytics project focused on exploring Chennai MTC datasets and presenting useful operational insights.
+</td>
+<td width="50%" valign="top">
 
-- Analyzed routes, trips, stops and scheduled timings.
-- Used Python, Pandas and NumPy for data exploration.
-- Developed interactive Power BI dashboards.
-- Presented transportation patterns through visual reports.
+### 📈 TransitPulse
+Power BI | Python | Pandas | NumPy
 
-**Tech Stack:** Python, Pandas, NumPy, Power BI
+- Public transport reliability analysis.
+- Data cleaning and exploratory analysis.
+- Power BI dashboard and visual reporting.
 
-🔗 [GitHub Repository](https://github.com/salich-123)
+[💻 GitHub](https://github.com/salich-123)
 
----
-
-### 4. ❤️ RAXT-Net – Cardiovascular Disease Prediction
-
-A hybrid machine learning-based cardiovascular disease prediction system.
-
-- Developed a classification workflow using XGBoost and TabNet.
-- Performed data preprocessing and feature extraction.
-- Evaluated model performance using Accuracy, Precision, Recall, F1-score and ROC-AUC.
-
-**Tech Stack:** Python, XGBoost, TabNet, TensorFlow, Streamlit
-
-🔗 [Live Demo](https://raxt-net-heart-disease-prediction-s.streamlit.app/)
-
-🔗 [GitHub Repository](https://github.com/salich-123/raxt-net-heart-disease-prediction)
-
----
-
+</td>
+</tr>
+</table>
 ## 💼 Internship Experience
 
 ### Data Science & Analyst Intern
