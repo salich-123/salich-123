@@ -84,7 +84,6 @@ Python | Streamlit | Pandas | NumPy
 - Interactive charts and AI-powered insights.
 
 [🔗 Live Demo](https://ai-data-analysis-assistants.streamlit.app/)  
-[💻 GitHub](https://github.com/salich-123/AI-Data-Analysis-Assistant)
 
 </td>
 <td width="50%" valign="top">
@@ -97,7 +96,6 @@ HTML | CSS | JavaScript
 - Distance calculation and destination alerts.
 
 [🌐 Live Website](https://smartstop-ai.vercel.app/)  
-[💻 GitHub](https://github.com/salich-123/SmartStop-AI)
 
 </td>
 </tr>
@@ -112,8 +110,6 @@ Python | XGBoost | TabNet | TensorFlow
 - Model evaluation using ML metrics.
 
 [🌐 Live Demo](https://raxt-net-heart-disease-prediction-s.streamlit.app/)  
-[💻 GitHub](https://github.com/salich-123/raxt-net-heart-disease-prediction)
-
 </td>
 <td width="50%" valign="top">
 
