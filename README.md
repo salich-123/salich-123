@@ -153,14 +153,13 @@ Erode Sengunthar Engineering College, Perundurai
 
 ## 📚 Courses & Certifications
 
-- Data Science – Login360, Chennai (2026 – Present)
+- Data Science – Login360, Chennai (2026)
 - Cloud Computing – NPTEL (2023)
 - Basics of Python – Infosys
 - Learning Pandas – Infosys
 - Data Visualization with Python – Cognitive Class
 - Power BI Workshop – Office Master
 - Generative AI in Data Analytics Workshop – Office Master
-- Advertisement Sales Prediction Using ML Workshop – Indian Info Tech
 
 ---
 
