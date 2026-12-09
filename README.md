@@ -71,12 +71,12 @@ Passionate about Data Science, Data Analytics, Artificial Intelligence, and buil
 ---
 ## 🚀 Featured Projects
 
-| Project | Description |
+| Project | Description | Live Link |
 |---|---|
-| 📊 AI Data Analysis Assistant | Interactive data analysis, visualization and AI-powered insights |[🔗 Live Demo](https://ai-data-analysis-assistants.streamlit.app/)  |
-| 🚌 SmartStop AI | Smart transportation and commute intelligence |[🌐 Live Website](https://smartstop-ai.vercel.app/)  |
+| 📊 AI Data Analysis Assistant | Interactive data analysis, visualization and AI-powered insights |[(https://ai-data-analysis-assistants.streamlit.app/)  |
+| 🚌 SmartStop AI | Smart transportation and commute intelligence |(https://smartstop-ai.vercel.app/)  |
 | 🚦 TransitPulse | Transit dashboard and commute data analysis |
-| ❤️ RAXT-Net | Machine learning-based heart disease prediction |[🌐 Live Demo](https://raxt-net-heart-disease-prediction-s.streamlit.app/)  |
+| ❤️ RAXT-Net | Machine learning-based heart disease prediction |(https://raxt-net-heart-disease-prediction-s.streamlit.app/)  |
 
 ## 📊 GitHub Statistics
 
